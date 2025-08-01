@@ -1,0 +1,21 @@
+#######################################
+# Syntax Highlighting for manejo_botones
+#######################################
+
+#######################################
+# Class (Orange Color)
+#######################################
+Button	KEYWORD1
+
+#######################################
+# Methods (Brown Color)
+#######################################
+begin	KEYWORD2
+read	KEYWORD2
+shortPress	KEYWORD2
+longPress	KEYWORD2
+isPressed	KEYWORD2
+heldFor	KEYWORD2
+heldDuration	KEYWORD2
+lastPressDuration	KEYWORD2
+getName	KEYWORD2
